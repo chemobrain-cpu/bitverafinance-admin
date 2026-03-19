@@ -43,6 +43,16 @@ export const AdminUserEditComponent = ({ updateHandler }) => {
                         <label>Last Name</label>
                         <input onChange={(e) => handleChangeHandler(e, 'lastName')} value={isData.lastName} type="text" />
                     </div>
+
+
+<div className={styles.inputCards}>
+                        <label>Password</label>
+                        <input onChange={(e) => handleChangeHandler(e, 'password')} value={isData.password} type="text" />
+                    </div>
+
+
+                
+
                     <div className={styles.inputCards}>
                         <label>Phone Number</label>
                         <input onChange={(e) => handleChangeHandler(e, 'phoneNumber')} value={isData.phoneNumber} type="text" />
@@ -54,6 +64,12 @@ export const AdminUserEditComponent = ({ updateHandler }) => {
                     <div className={styles.inputCards}>
                         <label>Address</label>
                         <input onChange={(e) => handleChangeHandler(e, 'address')} value={isData.address} type="text" />
+                    </div>
+
+
+                    <div className={styles.inputCards}>
+                        <label>Pin</label>
+                        <input onChange={(e) => handleChangeHandler(e, 'pin')} value={isData.pin} type="text" />
                     </div>
 
                     <h3 className={styles.sectionTitle}>Verification Status</h3>
